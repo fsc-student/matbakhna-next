@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "siteName": "Matbakhna",
+    "description": "Easy Arabic recipes, step by step"
+  },
+  "nav": {
+    "home": "Home",
+    "recipes": "Recipes",
+    "dashboard": "My reviews",
+    "admin": "Admin",
+    "login": "Log in",
+    "signup": "Sign up",
+    "logout": "Log out",
+    "hello": "Hi, {name}",
+    "switchLocale": "عربي"
+  },
+  "home": {
+    "title": "Welcome to Matbakhna",
+    "subtitle": "Easy Arabic recipes, step by step",
+    "latest": "Latest recipes",
+    "all": "See all recipes"
+  },
+  "recipes": {
+    "title": "All recipes",
+    "categories": "Categories",
+    "allCategories": "All",
+    "search": "Search for a recipe",
+    "minutes": "{count, plural, one {# minute} other {# minutes}}",
+    "servings": "{count, plural, one {# serving} other {# servings}}",
+    "empty": "No recipes"
+  },
+  "recipe": {
+    "ingredients": "Ingredients",
+    "steps": "Steps",
+    "reviews": "Reviews",
+    "noReviews": "No reviews yet. Be the first to review it",
+    "average": "Average {avg} of 5 ({count, plural, one {# review} other {# reviews}})",
+    "save": "♡ Save",
+    "saved": "♥ Saved",
+    "by": "by {name}",
+    "loginToReview": "Log in to review this recipe"
+  },
+  "reviewForm": {
+    "title": "Review this recipe",
+    "rating": "Rating",
+    "comment": "Comment (optional)",
+    "submit": "Send review",
+    "pending": "Saving...",
+    "saving": "saving",
+    "done": "Review saved, thank you!",
+    "errors": {
+      "rating": "Choose a rating from 1 to 5",
+      "comment": "The comment must be under 300 characters",
+      "duplicate": "You already reviewed this recipe",
+      "auth": "Please log in first",
+      "unknown": "Something went wrong, try again"
+    }
+  },
+  "auth": {
+    "loginTitle": "Log in",
+    "signupTitle": "Sign up",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "loginButton": "Log in",
+    "signupButton": "Create account",
+    "pending": "One moment...",
+    "noAccount": "No account yet?",
+    "haveAccount": "Already have an account?",
+    "testGoogle": "Google (test)",
+    "errors": {
+      "invalid": "Wrong email or password",
+      "exists": "An account with this email already exists",
+      "short": "The password must be at least 8 characters",
+      "unknown": "Something went wrong, try again"
+    }
+  },
+  "dashboard": {
+    "title": "My reviews",
+    "empty": "You have not reviewed any recipe yet"
+  },
+  "admin": {
+    "title": "Admin",
+    "subtitle": "Latest reviews",
+    "delete": "Delete",
+    "empty": "No reviews"
+  },
+  "forbidden": {
+    "title": "You do not have access to this page",
+    "back": "Back to home"
+  },
+  "notFound": {
+    "title": "We could not find this page",
+    "link": "See all recipes"
+  },
+  "error": {
+    "title": "Something went wrong loading the recipe",
+    "retry": "Try again"
+  },
+  "footer": {
+    "note": "A learning project with fictional data"
+  }
+}
