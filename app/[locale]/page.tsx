@@ -11,6 +11,9 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
 
   return (
     <div className="space-y-10">
+      <div className="rounded-xl border border-warn/50 bg-warn/10 px-6 py-4 text-center text-lg font-bold text-warn">
+        {locale === "ar" ? "🌙 وصفات رمضان قريباً" : "🌙 Ramadan recipes coming soon"}
+      </div>
       <section className="rounded-2xl border border-line bg-surface p-10">
         <h1 className="text-4xl font-bold">{t("title")}</h1>
         <p className="mt-3 text-lg text-muted">{t("subtitle")}</p>
